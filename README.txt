@@ -6,42 +6,45 @@ PROJECT
 - Main branch: main
 - Hosting: GitHub Pages (static website)
 
-WEBSITE FILES
-- index.html: website structure, services, portfolio and contact form
-- style.css: responsive layout and website styling
-- script.js: mobile navigation, portfolio filters, image lightbox and WhatsApp enquiry form
-- assets/: portfolio images used by the website
-
-CURRENT PORTFOLIO IMAGES
-1. assets/01-obadiah-personal-brand.jpg
-2. assets/02-church-event-poster.jpg
-3. assets/03-graphic-design-services.jpg
-4. assets/04-political-campaign-poster.jpg
-
-CONTACT SETTINGS
+CONTACT
 - WhatsApp: 0790461325
-- WhatsApp international format in script.js: 254790461325
+- International WhatsApp format: 254790461325
 - Email: obadiwanyoke098@gmail.com
-- The contact form prepares an enquiry and opens WhatsApp. The website does not store submitted form details.
+- Location: Njabini, Nyandarua County, Kenya
+
+PORTFOLIO ASSETS VERIFIED IN REPOSITORY
+- assets/01-obadiah-personal-brand.jpg
+- assets/02-church-event-poster.jpg
+- assets/03-graphic-design-services.jpg
+- assets/04-political-campaign-poster.jpg
+
+WEBSITE FEATURES
+- Responsive navigation and portfolio filters
+- Portfolio image preview/lightbox
+- WhatsApp enquiry form (opens WhatsApp; does not store submissions)
+- Floating WhatsApp hire button
+- Service and package enquiry links
+- Testimonials invitation (no fabricated reviews)
+- SEO title, description, canonical URL, Open Graph and JSON-LD business information
+- robots.txt and sitemap.xml
+
+PRICING
+- Basic logo design starts at KSh 1,000, as supplied by the business owner.
+- Other services and packages are quoted after reviewing the customer brief.
+- Do not publish additional fixed prices without the owner's approval.
 
 IMPORTANT
-- The WhatsApp number is already configured in script.js. Do not replace it with an empty value.
-- Email and WhatsApp links are already added in index.html.
-- Review portfolio images and confirm you have permission to publish them and that visible details are correct.
-- Review service descriptions and any prices before advertising them. Do not publish placeholder prices as confirmed offers.
-- Never place passwords, private tokens or secret API keys in public website files.
+- Review all displayed portfolio artwork and confirm permission to publish it.
+- Publish only genuine client testimonials after receiving permission.
+- Never put passwords, access tokens or secret API keys in public website files.
+- GitHub Pages changes may take a short time to appear after a commit.
 
-PREVIEW AND TEST ON ANDROID
-1. Open the published website in Chrome.
-2. Refresh the page if an older version appears. You can also try a private/incognito tab to avoid an old cached copy.
-3. Test the navigation menu and each portfolio filter.
-4. Open each portfolio image to check the lightbox and image quality.
-5. Tap the email link and confirm it opens your email app.
-6. Submit a test enquiry with sample details and confirm WhatsApp opens with the prepared message. Do not send the test message unless you intend to.
-7. Check the page on both mobile and desktop screen sizes if possible.
-
-GITHUB PAGES
-- The site is configured as a static GitHub Pages website.
-- Latest Pages build and deployment completed successfully on 25 December 2026.
-- Changes committed to the main branch are published by GitHub Pages after its deployment process completes.
-- A custom domain is optional; the current GitHub Pages address works without purchasing one.
+TESTING CHECKLIST
+1. Open the live site and refresh.
+2. Test the mobile navigation and portfolio filters.
+3. Open all four portfolio images.
+4. Test email and WhatsApp links.
+5. Submit a sample enquiry and verify WhatsApp opens; do not send unless intended.
+6. Check layout on mobile and desktop.
+7. Visit /robots.txt and /sitemap.xml.
+8. Check Google Search Console ownership and submit the sitemap.

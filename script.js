@@ -1,38 +1,40 @@
-/*
-  WEBSITE SETTINGS
-  WhatsApp business number in international format:
-  Kenya country code + number, digits only (no +, spaces, or dashes).
-*/
+/* Obadiah Wanyoike Graphics Design — site interactions */
+"use strict";
 const WHATSAPP_NUMBER = "254790461325";
-
 const menuToggle = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
 
-menuToggle.addEventListener("click", () => {
-  const isOpen = navMenu.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(isOpen));
-  menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
-  menuToggle.textContent = isOpen ? "×" : "☰";
-});
+if (menuToggle && navMenu) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navMenu.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+    menuToggle.textContent = isOpen ? "×" : "☰";
+  });
+  navMenu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+    navMenu.classList.remove("open");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+    menuToggle.textContent = "☰";
+  }));
+}
 
-navMenu.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-  navMenu.classList.remove("open");
-  menuToggle.setAttribute("aria-expanded", "false");
-  menuToggle.setAttribute("aria-label", "Open navigation");
-  menuToggle.textContent = "☰";
-}));
-
-document.getElementById("year").textContent = new Date().getFullYear();
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
 
 const filterButtons = document.querySelectorAll(".filter-btn");
 const portfolioCards = document.querySelectorAll(".portfolio-card");
 filterButtons.forEach(button => {
   button.addEventListener("click", () => {
-    filterButtons.forEach(item => item.classList.remove("active"));
+    filterButtons.forEach(item => {
+      item.classList.remove("active");
+      item.setAttribute("aria-pressed", "false");
+    });
     button.classList.add("active");
+    button.setAttribute("aria-pressed", "true");
     const filter = button.dataset.filter;
     portfolioCards.forEach(card => {
-      const categories = card.dataset.category.split(" ");
+      const categories = (card.dataset.category || "").split(" ");
       card.hidden = filter !== "all" && !categories.includes(filter);
     });
   });
@@ -42,56 +44,55 @@ const lightbox = document.getElementById("lightbox");
 const lightboxImage = document.getElementById("lightboxImage");
 const lightboxTitle = document.getElementById("lightboxTitle");
 const lightboxClose = document.getElementById("lightboxClose");
+let lastFocusedElement = null;
 
-portfolioCards.forEach(card => {
-  card.addEventListener("click", () => {
-    lightboxImage.src = card.dataset.image;
-    lightboxImage.alt = card.querySelector("img").alt;
-    lightboxTitle.textContent = card.dataset.title;
-    lightbox.hidden = false;
-    lightboxClose.focus();
-  });
-});
 function closeLightbox() {
+  if (!lightbox || lightbox.hidden) return;
   lightbox.hidden = true;
-  lightboxImage.src = "";
+  if (lightboxImage) lightboxImage.src = "";
+  if (lastFocusedElement) lastFocusedElement.focus();
 }
-lightboxClose.addEventListener("click", closeLightbox);
-lightbox.addEventListener("click", event => {
+portfolioCards.forEach(card => card.addEventListener("click", () => {
+  if (!lightbox || !lightboxImage) return;
+  lastFocusedElement = card;
+  lightboxImage.src = card.dataset.image;
+  lightboxImage.alt = card.querySelector("img")?.alt || card.dataset.title || "Portfolio design";
+  if (lightboxTitle) lightboxTitle.textContent = card.dataset.title || "Portfolio sample";
+  lightbox.hidden = false;
+  if (lightboxClose) lightboxClose.focus();
+}));
+if (lightboxClose) lightboxClose.addEventListener("click", closeLightbox);
+if (lightbox) lightbox.addEventListener("click", event => {
   if (event.target === lightbox) closeLightbox();
 });
 document.addEventListener("keydown", event => {
-  if (event.key === "Escape" && !lightbox.hidden) closeLightbox();
+  if (event.key === "Escape") closeLightbox();
 });
 
-document.querySelectorAll("[data-service]").forEach(link => {
-  link.addEventListener("click", () => {
-    const select = document.getElementById("serviceSelect");
-    select.value = link.dataset.service;
-  });
-});
-document.querySelectorAll("[data-package]").forEach(link => {
-  link.addEventListener("click", () => {
-    document.getElementById("projectDetails").value = "I would like to enquire about the " + link.dataset.package + " package. Please share the price and details.";
-  });
-});
-
-document.getElementById("contactForm").addEventListener("submit", event => {
+const contactForm = document.getElementById("contactForm");
+if (contactForm) contactForm.addEventListener("submit", event => {
   event.preventDefault();
-  const name = document.getElementById("customerName").value.trim();
-  const service = document.getElementById("serviceSelect").value;
-  const details = document.getElementById("projectDetails").value.trim();
+  const name = document.getElementById("customerName")?.value.trim() || "";
+  const service = document.getElementById("serviceSelect")?.value || "";
+  const selectedPackage = document.getElementById("packageSelect")?.value || "Not selected";
+  const details = document.getElementById("projectDetails")?.value.trim() || "";
   const note = document.getElementById("formNote");
-
   if (!name || !service || !details) {
-    note.textContent = "Please complete all fields before continuing.";
+    if (note) note.textContent = "Please complete your name, service and project details.";
     return;
   }
   if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
-    note.textContent = "WhatsApp could not be opened. Please check your internet connection or contact me directly on WhatsApp. Your details have not been stored.";
+    if (note) note.textContent = "The WhatsApp contact is not configured correctly. Please use the direct contact link.";
     return;
   }
-  const message = `Hello Obadiah, my name is ${name}. I am interested in: ${service}. Project details: ${details}`;
-  const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
-  window.open(url, "_blank", "noopener,noreferrer");
+  const message = [
+    "Hello Obadiah, I would like a graphic design quotation.",
+    "Name: " + name,
+    "Service: " + service,
+    "Package: " + selectedPackage,
+    "Project details: " + details
+  ].join("\n");
+  const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+  const opened = window.open(url, "_blank", "noopener,noreferrer");
+  if (!opened && note) note.textContent = "If WhatsApp did not open automatically, please use the green WhatsApp button on this page. Your form details were not stored.";
 });

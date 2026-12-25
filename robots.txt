@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://obadiwanyoike098-hash.github.io/Obadiah-wanyoike-graphics/sitemap.xml

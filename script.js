@@ -1,10 +1,9 @@
 /*
   WEBSITE SETTINGS
-  Add your WhatsApp number later using Kenya's international format:
-  2547XXXXXXXX (digits only; no +, spaces, or dashes).
-  Example only: const WHATSAPP_NUMBER = "2547XXXXXXXX";
+  WhatsApp business number in international format:
+  Kenya country code + number, digits only (no +, spaces, or dashes).
 */
-const WHATSAPP_NUMBER = ""; // Add your own number between the quotes when ready.
+const WHATSAPP_NUMBER = "254790461325";
 
 const menuToggle = document.getElementById("menuToggle");
 const navMenu = document.getElementById("navMenu");
@@ -89,7 +88,7 @@ document.getElementById("contactForm").addEventListener("submit", event => {
     return;
   }
   if (!/^\d{10,15}$/.test(WHATSAPP_NUMBER)) {
-    note.textContent = "Your form is ready, but WhatsApp is not connected yet. Add your business number in script.js, then try again. Your details have not been sent or stored.";
+    note.textContent = "WhatsApp could not be opened. Please check your internet connection or contact me directly on WhatsApp. Your details have not been stored.";
     return;
   }
   const message = `Hello Obadiah, my name is ${name}. I am interested in: ${service}. Project details: ${details}`;

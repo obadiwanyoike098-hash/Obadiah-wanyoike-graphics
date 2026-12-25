@@ -29,9 +29,15 @@ WEBSITE FEATURES
 - robots.txt and sitemap.xml
 
 PRICING
-- Basic logo design starts at KSh 1,000, as supplied by the business owner.
-- Other services and packages are quoted after reviewing the customer brief.
-- Do not publish additional fixed prices without the owner's approval.
+- Logo design: KSh 500.
+- Business poster: KSh 500.
+- Flyer design: KSh 500.
+- Social media post: KSh 250.
+- Business card design: KSh 250.
+- Political campaign poster: KSh 750.
+- Five social media designs: KSh 1,250.
+- Company profile: custom quotation; no fixed price.
+- Prices cover design work only unless stated otherwise. Printing, urgent delivery, extra concepts, additional revisions, extra sizes and work outside the agreed scope may cost extra. Confirm scope and final price before starting.
 
 IMPORTANT
 - Review all displayed portfolio artwork and confirm permission to publish it.

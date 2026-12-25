@@ -1,35 +1,47 @@
-OBADIAH WANYOIKE GRAPHICS DESIGN — WEBSITE STARTER
+OBADIAH WANYOIKE GRAPHICS DESIGN — WEBSITE
 
-CONTENTS
-- index.html: website structure and content
-- style.css: layout, responsive styling, black-and-gold theme
-- script.js: mobile menu, portfolio filters, image lightbox, enquiry handling
-- assets/: the six portfolio images supplied in the chat
+PROJECT
+- Repository: obadiwanyoike098-hash/Obadiah-wanyoike-graphics
+- Published site: https://obadiwanyoike098-hash.github.io/Obadiah-wanyoike-graphics/
+- Main branch: main
+- Hosting: GitHub Pages (static website)
 
-IMPORTANT SETTINGS
-1. Open script.js in a text editor.
-2. Find: const WHATSAPP_NUMBER = "";
-3. Later, replace the empty quotes with your WhatsApp number in international digits-only format.
-   Kenya example format: 2547XXXXXXXX (do not include +, spaces, or hyphens).
-4. Save the file.
+WEBSITE FILES
+- index.html: website structure, services, portfolio and contact form
+- style.css: responsive layout and website styling
+- script.js: mobile navigation, portfolio filters, image lightbox and WhatsApp enquiry form
+- assets/: portfolio images used by the website
 
-PRICES AND CONTACT
-- Prices are placeholders. Edit them in index.html before publishing.
-- The email is intentionally a placeholder.
-- The enquiry form does not store submissions. When a WhatsApp number is configured, it opens WhatsApp with the visitor's message.
-- Some portfolio images contain contact details and campaign content. Check that you have permission to publish them and that visible details are correct before making the site public.
+CURRENT PORTFOLIO IMAGES
+1. assets/01-obadiah-personal-brand.jpg
+2. assets/02-church-event-poster.jpg
+3. assets/03-graphic-design-services.jpg
+4. assets/04-political-campaign-poster.jpg
 
-PREVIEW ON ANDROID
-1. Extract the ZIP into a folder using a file manager.
-2. Open index.html in a browser if your file manager allows it.
-3. If local preview does not load CSS/JavaScript correctly, use an Android-friendly HTML editor with preview or upload the folder to a static hosting service.
+CONTACT SETTINGS
+- WhatsApp: 0790461325
+- WhatsApp international format in script.js: 254790461325
+- Email: obadiwanyoke098@gmail.com
+- The contact form prepares an enquiry and opens WhatsApp. The website does not store submitted form details.
 
-FREE HOSTING
-This is a static site and can be hosted on a compatible free static hosting service. You will need to create and manage the hosting account yourself; this package does not publish the website automatically. A custom domain is optional and may cost money.
+IMPORTANT
+- The WhatsApp number is already configured in script.js. Do not replace it with an empty value.
+- Email and WhatsApp links are already added in index.html.
+- Review portfolio images and confirm you have permission to publish them and that visible details are correct.
+- Review service descriptions and any prices before advertising them. Do not publish placeholder prices as confirmed offers.
+- Never place passwords, private tokens or secret API keys in public website files.
 
-BEFORE PUBLISHING
-- Replace all price placeholders.
-- Add your actual WhatsApp number and email if desired.
-- Review every portfolio image and its permissions.
-- Test all links and the contact flow on your phone.
-- Do not put passwords or secret API keys into these public website files.
+PREVIEW AND TEST ON ANDROID
+1. Open the published website in Chrome.
+2. Refresh the page if an older version appears. You can also try a private/incognito tab to avoid an old cached copy.
+3. Test the navigation menu and each portfolio filter.
+4. Open each portfolio image to check the lightbox and image quality.
+5. Tap the email link and confirm it opens your email app.
+6. Submit a test enquiry with sample details and confirm WhatsApp opens with the prepared message. Do not send the test message unless you intend to.
+7. Check the page on both mobile and desktop screen sizes if possible.
+
+GITHUB PAGES
+- The site is configured as a static GitHub Pages website.
+- Latest Pages build and deployment completed successfully on 25 December 2026.
+- Changes committed to the main branch are published by GitHub Pages after its deployment process completes.
+- A custom domain is optional; the current GitHub Pages address works without purchasing one.

@@ -1,4 +1,4 @@
-OBADIAH WANYOIKE GRAPHICS DESIGN — WEBSITE
+OBADIAH WANYOIKE GRAPHICS DESIGN & SOCIAL MEDIA MANAGEMENT — WEBSITE
 
 PROJECT
 - Repository: obadiwanyoike098-hash/Obadiah-wanyoike-graphics
@@ -25,6 +25,8 @@ WEBSITE FEATURES
 - Floating WhatsApp hire button
 - Service and package enquiry links
 - Testimonials invitation (no fabricated reviews)
+- Social media management services, illustrative content formats and custom monthly packages
+- Contact form routes graphic design, social media management or combined enquiries to WhatsApp
 - SEO title, description, canonical URL, Open Graph and JSON-LD business information
 - robots.txt and sitemap.xml
 
@@ -37,7 +39,8 @@ PRICING
 - Political campaign poster: KSh 750.
 - Five social media designs: KSh 1,250.
 - Company profile: custom quotation; no fixed price.
-- Prices cover design work only unless stated otherwise. Printing, urgent delivery, extra concepts, additional revisions, extra sizes and work outside the agreed scope may cost extra. Confirm scope and final price before starting.
+- Social media management: custom monthly quotation based on platforms, content volume, publishing, engagement and reporting scope.
+- Graphic-design prices cover design work only unless stated otherwise. Social media management is quoted separately on a monthly basis. Printing, urgent delivery, extra concepts, additional revisions, extra sizes and work outside the agreed scope may cost extra. Confirm scope and final price before starting.
 
 IMPORTANT
 - Review all displayed portfolio artwork and confirm permission to publish it.
@@ -54,3 +57,9 @@ TESTING CHECKLIST
 6. Check layout on mobile and desktop.
 7. Visit /robots.txt and /sitemap.xml.
 8. Check Google Search Console ownership and submit the sitemap.
+
+SOCIAL MEDIA MANAGEMENT
+- Facebook Page, Instagram, TikTok and YouTube content support.
+- Content creation, graphics, captions, calendars, scheduling, publishing, engagement support, page optimization and performance summaries.
+- No guaranteed followers, viral reach or sales. Paid advertising is excluded unless separately agreed.
+- Client account access is requested only after the client authorizes it.

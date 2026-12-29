@@ -39,7 +39,7 @@ PRICING
 - Political campaign poster: KSh 750.
 - Five social media designs: KSh 1,250.
 - Company profile: custom quotation; no fixed price.
-- Social media management: custom monthly quotation based on platforms, content volume, publishing, engagement and reporting scope.
+- Social media management: Starter KES 10,000/month (1 platform, up to 12 posts); Business Growth KES 20,000/month (up to 2 platforms, up to 20 posts); Complete KES 35,000/month (up to 3 platforms, up to 30 posts). See the website for full package inclusions and conditions.
 - Graphic-design prices cover design work only unless stated otherwise. Social media management is quoted separately on a monthly basis. Printing, urgent delivery, extra concepts, additional revisions, extra sizes and work outside the agreed scope may cost extra. Confirm scope and final price before starting.
 
 IMPORTANT

@@ -85,11 +85,16 @@ if (contactForm) contactForm.addEventListener("submit", event => {
     if (note) note.textContent = "The WhatsApp contact is not configured correctly. Please use the direct contact link.";
     return;
   }
+  const serviceMessage = service === "Social Media Management"
+    ? "Hello Obadiah, I would like a social media management quotation."
+    : service === "Both Graphic Design and Social Media Management"
+      ? "Hello Obadiah, I would like a quotation for both graphic design and social media management."
+      : "Hello Obadiah, I would like a graphic design quotation.";
   const message = [
-    "Hello Obadiah, I would like a graphic design quotation.",
+    serviceMessage,
     "Name: " + name,
-    "Service: " + service,
-    "Package: " + selectedPackage,
+    "Service required: " + service,
+    "Package or design service: " + selectedPackage,
     "Project details: " + details
   ].join("\n");
   const url = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
